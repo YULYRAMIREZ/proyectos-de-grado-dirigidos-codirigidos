@@ -19,11 +19,6 @@ Registro de los trabajos de grado y prácticas que he dirigido o codirigido en p
 |---------|--------|-----|--------|
 | Febrero 2018 – Junio 2019 | Caracterización del perfil de los graduados del programa Ingeniería Industrial de la UIS, aplicando técnicas de minería de datos y analítica de texto | Codirectora | [Ver proyecto](ENLACE_AQUÍ) |
 
-## Universidad de Investigación y Desarrollo (UDI)
-
-| Periodo | Descripción | Rol | Enlace |
-|---------|-------------|-----|--------|
-| Agosto 2019 – Diciembre 2021 | Proyectos de grado del programa de Ingeniería Industrial | Directora | [Ver proyectos](ENLACE_AQUÍ) |
 
 ## Universidad Pontificia Bolivariana (UPB) – Práctica de grado
 
