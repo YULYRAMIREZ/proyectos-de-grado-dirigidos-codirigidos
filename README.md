@@ -23,7 +23,7 @@ Registro de los trabajos de grado y prácticas que he dirigido o codirigido en p
 
 | Periodo | Título | Rol | Lenguajes de programación | Despliegue visual | Enlace |
 |---|---|---|---|---|---|
-| Desde Octubre 2024 | Propuesta de mejora en la gestión y seguimiento de contratos en el Patrimonio Autónomo Colombia Productiva | Directora de la práctica | No | Power BI| [Ver proyecto](ENLACE_AQUÍ) |
+| Desde Octubre 2024 | Propuesta de mejora en la gestión y seguimiento de contratos en el Patrimonio Autónomo Colombia Productiva | Directora de la práctica | No | Power BI|  |
 
 ---
 
