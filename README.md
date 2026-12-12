@@ -17,7 +17,7 @@ Registro de los trabajos de grado y prácticas que he dirigido o codirigido en p
 
 | Periodo | Título | Rol | Lenguajes de programación | Despliegue visual | Enlace |
 |---|---|---|---|---|---|
-| Febrero 2018 – Junio 2019 | Caracterización del perfil de los graduados del programa Ingeniería Industrial de la UIS, aplicando técnicas de minería de datos y analítica de texto | Codirectora | R | Sí  | [Ver proyecto](ENLACE_AQUÍ) |
+| Febrero 2018 – Junio 2019 | Caracterización del perfil de los graduados del programa Ingeniería Industrial de la UIS, aplicando técnicas de minería de datos y analítica de texto | Tutora | R | No  | [Documento](https://noesis.uis.edu.co/entities/publication/2eded8f8-6591-40fd-89ae-5bc9f747d183) |
 
 ## Universidad Pontificia Bolivariana (UPB, Santander -Colombia) – Práctica de grado
 
